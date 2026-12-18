@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0c">
+  <title>ТехПульс — технічні новини та навчання</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <header class="topbar glass" id="topbar">
+    <a href="#feed" class="logo">
+      <span class="logo-mark">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+      </span>
+      <span class="logo-text">ТехПульс</span>
+    </a>
+
+    <label class="search">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="search" type="search" placeholder="Пошук статей і тегів" autocomplete="off" aria-label="Пошук">
+      <kbd>/</kbd>
+    </label>
+
+    <a href="#profile" class="streak-chip" id="streak-chip" title="Днів поспіль"></a>
+  </header>
+
+  <main class="view" id="view"></main>
+
+  <nav class="tabbar glass" id="tabbar" aria-label="Головна навігація">
+    <span class="tab-indicator"></span>
+    <a href="#feed" class="tab" data-route="feed">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a1 1 0 0 1 1 1v14a1 1 0 0 0 1 1H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1z"/><path d="M17 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg>
+      <span>Стрічка</span>
+    </a>
+    <a href="#live" class="tab" data-route="live">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+      <span>Наживо</span>
+    </a>
+    <a href="#learn" class="tab" data-route="learn">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c3.5 2.5 8.5 2.5 12 0v-4.5"/><path d="M22 9v5"/></svg>
+      <span>Навчання</span>
+    </a>
+    <a href="#saved" class="tab" data-route="saved">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1z"/></svg>
+      <span>Збережене</span>
+      <b class="badge" id="saved-badge" hidden></b>
+    </a>
+    <a href="#profile" class="tab" data-route="profile">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.4-6 8-6s6.8 2 8 6"/></svg>
+      <span>Профіль</span>
+    </a>
+  </nav>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="sheet" role="dialog" aria-modal="true">
+      <div class="sheet-bar">
+        <span class="grabber"></span>
+        <button class="icon-btn" data-action="close-sheet" aria-label="Закрити">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="sheet-content" id="sheet-content"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
